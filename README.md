@@ -1,18 +1,39 @@
 
+
 # YuvaIntern - Week 1 Python Basics
 
 ## Project Description
-This project is part of the Week 1 Python Basics Assignment.
+This repository contains my Week 1 Python Basics Internship Assignment.
 
-## Task Completed
-- Student Marks Calculator
-- Takes marks in five subjects.
+## Tasks Completed
+
+### Task 1: Variables and If-Else
+- Created variables using different Python data types.
+- Practised conditional statements.
+- Displayed student details and pass/fail results.
+
+### Task 2: Simple Calculator
+- Performs addition, subtraction, multiplication and division.
+- Accepts numbers and operators from the user.
+- Handles division by zero.
+
+### Task 3: Student Marks Calculator
+- Accepts marks in five subjects.
 - Calculates total marks and percentage.
-- Displays the student's grade.
+- Assigns grades from A to Fail.
 
-## Technology Used
+## Technologies Used
 - Python
+- Google Colab
 
-## File
+## Project Files
+- variables_if_else.py
+- calculator.py
 - student_marks.py
 
+## Learning Outcomes
+Practised variables, data types, input(), operators,
+if-else statements and basic problem-solving.
+
+## Google Colab
+Add your Week 1 notebook link here.
