@@ -36,4 +36,5 @@ Practised variables, data types, input(), operators,
 if-else statements and basic problem-solving.
 
 ## Google Colab
-Add your Week 1 notebook link here.
+https://colab.research.google.com/drive/143rydwKzVKbKyNUyg4Ha4zDILdXWbw0z?usp=sharing
+
